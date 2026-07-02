@@ -1,0 +1,8 @@
+{
+  "name": "Retail Sales Intelligence App",
+  "description": "Upload retail store and sales data to view KPIs, visual insights, and action-oriented business summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
